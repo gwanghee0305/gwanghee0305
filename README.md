@@ -1,5 +1,5 @@
 <!-- Header -->
-![rect](https://capsule-render.vercel.app/api?type=rect&color=gradient&text=gwanghee&fontAlign=30&fontSize=30&textBg=true&desc=Problem%20Solving%20Developer&descAlign=60&descAlignY=50)
+![rect](https://capsule-render.vercel.app/api?type=rect&color=gradient&text=Gwanghee&fontAlign=30&fontSize=30&textBg=true&desc=Problem%20Solving%20Developer&descAlign=60&descAlignY=50)
 
 ---
 
